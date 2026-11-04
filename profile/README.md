@@ -2,23 +2,24 @@
 
 # OMNICOM
 
-**ITSM/ESM consultancy & solutions**
+**ITSM/ESM consultancy**
 
-We deploy and customize IT service management platforms, including GLPI, Xurrent, HaloITSM and others. This org is where we open-source the tooling we build along the way.
+We deploy and customize IT service management platforms like GLPI, Xurrent and HaloITSM for government and enterprise clients. This is where we publish the tooling we build along the way.
 
-[omnicom.digital](https://www.omnicom.digital) · [OMNICOM-Digital.github.io](https://OMNICOM-Digital.github.io)
+[omnicom.digital](https://www.omnicom.digital) · [omnicom-digital.github.io](https://omnicom-digital.github.io)
 
 </div>
 
 ---
 
-## What we're building
+## Projects
 
-**[GLPI MCP Server Plugin](https://OMNICOM-Digital.github.io/#projects)**: a GLPI plugin that exposes GLPI as an MCP (Model Context Protocol) server, so AI assistants like Microsoft Copilot and Claude can work directly with tickets, the knowledge base, users, groups, and the service catalog, through a standard tool interface instead of one-off custom integrations per client.
+| Project | What it is | Get it |
+| --- | --- | --- |
+| **[MCP Server for GLPI](https://github.com/OMNICOM-Digital/mcpserver)** | Exposes GLPI as an MCP server, so AI assistants like Claude and Microsoft Copilot work with tickets, the knowledge base, projects, users and the service catalog. Full toolset including writes; every change is previewed and only written after the user approves it. | [Pricing and order](https://www.omnicom.digital/en/our-services/methodologies-and-tools/glpi/mcp-server-plugin/) |
+| **[MCP Server Lite for GLPI](https://github.com/OMNICOM-Digital/mcpserver-lite)** | The free, read-only edition: 33 read tools, and every user signs in with their own GLPI rights. | [Free download](https://github.com/OMNICOM-Digital/mcpserver-lite/releases/latest) |
 
-Alongside it, we publish the internal tooling we lean on day to day: GLPI notification templates, service catalog icon sets, and backup/ops scripts for production GLPI environments.
-
-See **[OMNICOM-Digital.github.io](https://OMNICOM-Digital.github.io)** for the full write-up on each project.
+Both are built for GLPI 11 and get security fixes for five years from each release on GitHub Releases.
 
 ## Where we work
 
@@ -30,8 +31,9 @@ See **[OMNICOM-Digital.github.io](https://OMNICOM-Digital.github.io)** for the f
 
 ## Get in touch
 
-Using GLPI and curious about the MCP server plugin, or want to talk ITSM tooling? Reach us at [sales@omnicom.sk](mailto:sales@omnicom.sk) or via [omnicom.digital](https://www.omnicom.digital).
+Questions about the plugins or ITSM tooling: [sales@omnicom.digital](mailto:sales@omnicom.digital) or [omnicom.digital](https://www.omnicom.digital).
+Security reports: [security@omnicom.digital](mailto:security@omnicom.digital), see each repository's SECURITY.md.
 
 ---
 
-<sub>OMNICOM, s.r.o. · Lakeside park, Tomášikova 64 · 831 04 Bratislava, Slovak Republic</sub>
+<sub>OMNICOM s.r.o. · Lakeside park, Tomášikova 64 · 831 04 Bratislava, Slovak Republic</sub>
