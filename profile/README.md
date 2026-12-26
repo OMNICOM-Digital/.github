@@ -1,32 +1,30 @@
-<a href="https://www.omnicom.digital/en/"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/banner.png" alt="OMNICOM. Service management that works." width="100%"></a>
+<div align="center">
 
-OMNICOM has helped organisations run their IT and business services for more than 30 years. On GitHub we publish the plugins we build for GLPI.
+<a href="https://www.omnicom.digital/en/"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/globe-still-light.webp"><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/globe-still-dark.webp"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/globe-light.webp"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/globe-dark.webp" alt="Spinning globe with connections from Bratislava to the world" width="720"></picture></a><br>
+<a href="https://www.omnicom.digital/en/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/title-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/title-dark.svg" alt="OMNICOM. Service management that works. ITSM and ESM consulting, solutions and courses." width="900"></picture></a>
 
-**[omnicom.digital](https://www.omnicom.digital/en/)** | [GitHub page](https://omnicom-digital.github.io) | [Contact](https://www.omnicom.digital/en/contact/)
+<a href="https://www.omnicom.digital/en/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-website-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-website-dark.svg" alt="omnicom.digital" width="177"></picture></a>
+<a href="https://www.omnicom.digital/en/our-services/consulting/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-consulting-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-consulting-dark.svg" alt="Consulting" width="134"></picture></a>
+<a href="https://www.omnicom.digital/en/our-services/methodologies-and-tools/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-solutions-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-solutions-dark.svg" alt="Solutions" width="123"></picture></a>
+<a href="https://www.omnicom.digital/en/events-courses/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-academy-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-academy-dark.svg" alt="Academy" width="122"></picture></a>
+<a href="https://www.omnicom.digital/en/contact/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-contact-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-contact-dark.svg" alt="Contact" width="110"></picture></a>
 
-## What we do
+<br>
 
-- **[Consulting](https://www.omnicom.digital/en/our-services/consulting/):** process assessment and design, service management based on ITIL
-- **[Solutions](https://www.omnicom.digital/en/our-services/methodologies-and-tools/):** GLPI, Xurrent, HaloITSM, Lansweeper and Ausemio, from implementation to integration and migration
-- **[Academy](https://www.omnicom.digital/en/events-courses/):** ITIL, PRINCE2, DevOps, Agile and Lean IT courses, tests and workshops
+<picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/plugins-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/plugins-dark.svg" alt="Plugins for GLPI. Add-ons we build for your own GLPI 11." width="900"></picture>
 
-## Plugins for GLPI
+<a href="https://github.com/OMNICOM-Digital/mcpserver"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/mcp-server-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/mcp-server-dark.svg" alt="GLPI plugin MCP Server: AI assistants work in GLPI. You approve every change." width="270"></picture></a>
+<a href="https://github.com/OMNICOM-Digital/mcpserver-lite"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/mcp-server-lite-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/mcp-server-lite-dark.svg" alt="GLPI plugin MCP Server Lite: AI assistants read GLPI. Free, and can change nothing." width="270"></picture></a>
+<a href="https://github.com/OMNICOM-Digital/emailticketcleaner"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/email-ticket-cleaner-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/email-ticket-cleaner-dark.svg" alt="GLPI plugin Email Ticket Cleaner: keeps the message, removes signatures and quoted threads." width="270"></picture></a>
 
-| Plugin | What it does | Get it |
-| --- | --- | --- |
-| **[MCP Server](https://github.com/OMNICOM-Digital/mcpserver)** | Connects GLPI to AI assistants such as Microsoft Copilot and Claude. They can read and write, and by default every change waits for the user's approval. | [Pricing and order](https://www.omnicom.digital/en/our-services/methodologies-and-tools/glpi/plugins/mcp-server/) |
-| **[MCP Server Lite](https://github.com/OMNICOM-Digital/mcpserver-lite)** | The free, read-only edition with 33 read tools. | [Free download](https://github.com/OMNICOM-Digital/mcpserver-lite/releases/latest) |
-| **[Email Ticket Cleaner](https://github.com/OMNICOM-Digital/emailticketcleaner)** | Removes signatures, disclaimers and quoted threads from emails before they become tickets. | [Free download](https://github.com/OMNICOM-Digital/emailticketcleaner/releases/latest) |
+**Get the plugins:** [MCP Server](https://www.omnicom.digital/en/our-services/methodologies-and-tools/glpi/plugins/mcp-server/) (subscription) | [MCP Server Lite](https://github.com/OMNICOM-Digital/mcpserver-lite/releases/latest) (free) | [Email Ticket Cleaner](https://github.com/OMNICOM-Digital/emailticketcleaner/releases/latest) (free)<br>
+For GLPI 11, licensed under GPLv3. Every release gets security fixes for five years, free for everyone.
 
-All three are for GLPI 11 and licensed under GPLv3. Every release gets security fixes for five years, free for everyone.
+<br>
 
-## Best Technical Project 2026
+<a href="https://www.omnicom.digital/en/2026/10/19/omnicom-wins-best-glpi-project-2026/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/award-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/award-dark.svg" alt="Best Technical Project, GLPI Awards 2026: GLPI 11 at University Hospital Hradec Králové. 5,500+ users, 7,500+ assets synced every day, 40,000+ tickets migrated." width="900"></picture></a>
 
-Teclib', the company behind GLPI, gave us this award for the GLPI 11 implementation at University Hospital Hradec Králové: 5,500+ users, 7,500+ assets synced every day and 40,000+ tickets migrated with full history. [Read about the project](https://www.omnicom.digital/en/2026/10/19/omnicom-wins-best-glpi-project-2026/)
+<sub>Sales: <a href="mailto:sales@omnicom.digital">sales@omnicom.digital</a> | Security reports: <a href="mailto:security@omnicom.digital">security@omnicom.digital</a><br>
+OMNICOM s.r.o., Lakeside park, Tomášikova 64, 831 04 Bratislava, Slovak Republic</sub>
 
-## Contact
-
-Sales and questions: [sales@omnicom.digital](mailto:sales@omnicom.digital)<br>
-Security reports: [security@omnicom.digital](mailto:security@omnicom.digital)
-
-<sub>OMNICOM s.r.o., Lakeside park, Tomášikova 64, 831 04 Bratislava, Slovak Republic</sub>
+</div>
