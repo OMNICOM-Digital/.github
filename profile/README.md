@@ -23,7 +23,13 @@ For GLPI 11, licensed under GPLv3. Every release gets security fixes for five ye
 
 <br>
 
-<a href="https://www.omnicom.digital/en/2026/10/19/omnicom-wins-best-glpi-project-2026/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/award-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/award-dark.svg" alt="Best Technical Project, GLPI Awards 2026: GLPI 11 at University Hospital Hradec Králové. 5,500+ users, 7,500+ assets synced every day, 40,000+ tickets migrated." width="900"></picture></a>
+<a href="https://www.omnicom.digital/en/2026/10/19/omnicom-wins-best-glpi-project-2026/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/award-hologram-light.svg"><img align="middle" src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/award-hologram-dark.svg" alt="GLPI Awards 2026 trophy as a hologram: Best Technical Project, OMNICOM" width="290"></picture></a>
+<a href="https://www.omnicom.digital/en/2026/10/19/omnicom-wins-best-glpi-project-2026/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/award-text-light.svg"><img align="middle" src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/award-text-dark.svg" alt="Best Technical Project 2026. We won this GLPI Award with GLPI 11 at University Hospital Hradec Králové: 5,500+ users, 7,500+ assets synced every day, 40,000+ tickets migrated with full history." width="500"></picture></a>
+
+<a href="https://www.omnicom.digital/en/2026/10/19/omnicom-wins-best-glpi-project-2026/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-project-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-project-dark.svg" alt="Read about the project" width="230"></picture></a>
+<a href="https://www.glpi-project.org/en/partners-day-2026-in-marrakech/"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-winners-light.svg"><img src="https://raw.githubusercontent.com/OMNICOM-Digital/.github/main/profile/link-winners-dark.svg" alt="All winners" width="138"></picture></a>
+
+<br>
 
 <sub>Sales: <a href="mailto:sales@omnicom.digital">sales@omnicom.digital</a> | Security reports: <a href="mailto:security@omnicom.digital">security@omnicom.digital</a><br>
 OMNICOM s.r.o., Lakeside park, Tomášikova 64, 831 04 Bratislava, Slovak Republic</sub>
